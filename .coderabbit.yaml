@@ -9,7 +9,10 @@ reviews:
     # Match the engine's manual-review policy after installing the GitHub app.
     enabled: false
     drafts: false
-    base_branches: [main]
+    base_branches:
+      - '^main$'
+    ignore_usernames:
+      - 'dependabot[bot]'
   path_filters:
     - '!dist/**'
     - '!node_modules/**'
